@@ -100,12 +100,19 @@ nav a:hover {
 }
 
 .news-card {
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
     flex: 1;
     min-width: 220px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border: 1px solid #dbeafe;
+    box-shadow: 0 5px 18px rgba(15, 23, 42, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(15, 23, 42, 0.15);
 }
 
 .news-card h3 {
@@ -132,11 +139,13 @@ nav a:hover {
 .news-card a:hover {
     background-color: #dc2626;
 }footer {
-    background-color: #172554;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
     color: white;
     text-align: center;
-    padding: 25px;
-    margin-top: 40px;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 4px solid #60a5fa;
+    box-shadow: 0 -5px 20px rgba(15, 23, 42, 0.12);
 }
 
 footer h3 {
@@ -294,4 +303,145 @@ body {
     border-radius: 6px;
     font-weight: bold;
     white-space: nowrap;
+}
+/* هدر جدید خبرنما */
+.site-header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    padding: 28px 7%;
+    border-bottom: 4px solid #60a5fa;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.2);
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.logo-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #60a5fa;
+    color: #0f172a;
+    border-radius: 16px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.logo-text h1 {
+    margin: 0;
+    font-size: 32px;
+    color: white;
+}
+
+.logo-text p {
+    margin: 6px 0 0;
+    color: #bfdbfe;
+    font-size: 14px;
+}
+.header-description {
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    text-align: left;
+
+}
+.header-description span {
+    display: block;
+    margin-top: 7px;
+    color: #bfdbfe;
+    font-size: 13px;
+    font-weight: normal;
+}
+@media(max-width: 600px‌) {
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-description {
+        text-align: right;
+    }
+}
+/* طراحی جدید خبر ویژه */
+.featured-news {
+    position: relative;
+    background: linear-gradient(120deg, #0f172a, #1e40af);
+    color: white;
+    padding: 55px 45px;
+    margin: 35px auto;
+    max-width: 1100px;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.22);
+    overflow: hidden;
+}
+
+.featured-news h2 {
+    color: white;
+    font-size: 30px;
+    margin: 22px 0 15px;
+}
+
+.featured-news p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 2;
+    max-width: 650px;
+}
+
+.featured-news .news-label {
+    display: inline-block;
+    background: #dc2626;
+    color: white;
+    padding: 8px 17px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.featured-news a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: #1e3a8a;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.featured-news a:hover {
+    background: #bfdbfe;
+    transform: translateY(-3px);
+}
+@media (max-width: 600px) {
+
+    .featured-news {
+
+        padding: 30px 22px;
+
+        margin: 20px 12px;
+
+    }
+
+    .featured-news h2 {
+
+        font-size: 23px;
+
+    }
+
 }
